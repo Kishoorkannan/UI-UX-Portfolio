@@ -1,0 +1,183 @@
+@import '@fontsource/antonio/400.css';
+@import '@fontsource/antonio/500.css';
+@import '@fontsource/antonio/600.css';
+@import '@fontsource/antonio/700.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+@import 'tailwindcss';
+
+:root {
+  --bg-page: #ffffff;
+  --bg-surface: #f5f5f5;
+  --ink-primary: #1a1a1a;
+  --ink-secondary: #666666;
+  --ink-muted: #9e9e9e;
+  --accent: #111111;
+  --accent-hover: #6e6e6e;
+  --border-subtle: #dadada;
+  --font-display: 'Antonio', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html {
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  font-family: var(--font-body);
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  font-family: var(--font-body);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+/* Tabular numerals for jitter-free Portavia count-up animations */
+.tabular-stat {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'zero' on, 'tnum' on;
+}
+
+/* Portavia link hover transition */
+.portavia-link {
+  transition: color 0.2s cubic-bezier(0.5, 0, 0.88, 0.77);
+}
+
+.portavia-link:hover {
+  color: var(--accent-hover);
+}
+
+/* Portavia 3D rotateX nav link flip */
+.nav-flip-wrapper {
+  position: relative;
+  display: inline-block;
+  height: 26px;
+  line-height: 26px;
+  overflow: hidden;
+  perspective: 1200px;
+}
+
+.nav-flip-inner {
+  display: flex;
+  flex-direction: column;
+  transform-style: preserve-3d;
+  transform-origin: 50% 0% 0px;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-flip-trigger:hover .nav-flip-inner,
+.nav-flip-trigger:focus-visible .nav-flip-inner {
+  transform: rotateX(-90deg);
+}
+
+.nav-flip-face-default {
+  display: block;
+  height: 26px;
+  line-height: 26px;
+  backface-visibility: hidden;
+  transform: translateZ(13px);
+  transition: opacity 0.25s ease;
+}
+
+.nav-flip-face-hover {
+  display: block;
+  height: 26px;
+  line-height: 26px;
+  color: var(--accent-hover);
+  backface-visibility: hidden;
+  opacity: 0;
+  transform: rotateX(90deg) translateZ(13px);
+  transition: opacity 0.25s ease;
+}
+
+.nav-flip-trigger:hover .nav-flip-face-default,
+.nav-flip-trigger:focus-visible .nav-flip-face-default {
+  opacity: 0;
+}
+
+.nav-flip-trigger:hover .nav-flip-face-hover,
+.nav-flip-trigger:focus-visible .nav-flip-face-hover {
+  opacity: 1;
+}
+
+/* Outline pill CTA button (MY STORY, BROWSE ALL PROJECTS, SUBMIT) */
+.pill-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--accent);
+  border-radius: 99px;
+  color: var(--accent);
+  background-color: transparent;
+  font-family: var(--font-display);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  transition:
+    background-color 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.2s ease;
+}
+
+.pill-cta:hover,
+.pill-cta:focus-visible {
+  background-color: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}
+
+.pill-cta:active {
+  transform: scale(0.98);
+}
+
+/* Accessibility focus styles */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Portrait 3D tilt container */
+.tilt-perspective {
+  perspective: 1200px;
+}
+
+.tilt-card {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .nav-flip-inner {
+    transition: none;
+  }
+  .nav-flip-trigger:hover .nav-flip-inner,
+  .nav-flip-trigger:focus-visible .nav-flip-inner {
+    transform: none;
+  }
+  .nav-flip-trigger:hover .nav-flip-face-default {
+    color: var(--accent-hover);
+  }
+  .pill-cta,
+  .portavia-link {
+    transition-duration: 0.01ms;
+  }
+}
