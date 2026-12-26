@@ -14,6 +14,10 @@ import kiddoImg3 from '../assets/kiddo-3.webp';
 import elderlyImg1 from '../assets/elderly-1.webp';
 import elderlyImg2 from '../assets/elderly-2.webp';
 import elderlyImg3 from '../assets/elderly-3.webp';
+import mothrlyImg from '../assets/project-mothrly.webp';
+import mothrlyImg1 from '../assets/mothrly-1.webp';
+import mothrlyImg2 from '../assets/mothrly-2.webp';
+import mothrlyImg3 from '../assets/mothrly-3.webp';
 import serviceWebImg from '../assets/service-web.webp';
 import serviceProductImg from '../assets/service-product.webp';
 import serviceMobileImg from '../assets/service-mobile.webp';
@@ -186,6 +190,16 @@ export const PROJECTS_DATA = {
         'Redesigned the website with accessible layouts, clear information architecture, and intuitive navigation to improve the overall user experience.',
       image: elderlycareImg,
       alt: 'Elderly Wellness caregiver smiling and holding hands with senior woman',
+      hasDetailPage: true,
+    },
+    {
+      id: 'mothrly',
+      badge: 'Mobile App Design',
+      title: 'MOTHRLY',
+      description:
+        'Designed an all-in-one maternal care platform bringing together doctor consultations, nanny hiring, doula support, pediatric care, prenatal yoga, and baby growth tracking.',
+      image: mothrlyImg,
+      alt: 'Motherly maternal care specialists team portrait',
       hasDetailPage: true,
     },
   ] as ProjectItem[],
@@ -399,6 +413,38 @@ export const PROJECT_DETAILS: Record<string, ProjectDetailData> = {
     ],
     closingParagraphs: [
       'Through intuitive navigation, warm imagery, thoughtful typography, and a consistent visual identity, the redesign aims to simplify service discovery, build trust, and help families confidently access quality care for their loved ones from the comfort of home.',
+    ],
+    backLabel: 'Go Back',
+  },
+  mothrly: {
+    id: 'mothrly',
+    title: 'MOTHRLY',
+    heroImage: mothrlyImg1,
+    heroAlt: 'Motherly mobile app splash screen displayed on smartphone resting on wooden surface',
+    heroWidth: 1800,
+    heroHeight: 1095,
+    aboutHeading: 'ABOUT WEBSITE',
+    aboutParagraphs: [
+      'Motherly is an all-in-one maternal care platform designed to support parents throughout pregnancy, childbirth, and early parenting. The platform brings together trusted healthcare services—including doctor consultations, nanny hiring, doula support, pediatric care, prenatal yoga, and baby growth tracking—into one seamless digital experience.',
+      'Rather than switching between multiple apps and providers, parents can discover, book, and manage essential care services from a single intuitive interface.',
+    ],
+    sectionHeading: 'BUILT AROUND EVERYDAY CARE.',
+    sectionIntro:
+      'Motherly was designed with the belief that quality maternal care should be simple, connected, and always within reach. Every feature is thoughtfully organized to reduce stress, streamline decision-making, and help parents focus on what truly matters.',
+    galleryWidth: 1200,
+    galleryHeight: 1200,
+    galleryImages: [
+      {
+        src: mothrlyImg2,
+        alt: 'Motherly mobile app Vaccination at Home screen held outdoors',
+      },
+      {
+        src: mothrlyImg3,
+        alt: 'Motherly mobile app Booking Confirmed screen with prenatal yoga session details',
+      },
+    ],
+    closingParagraphs: [
+      'Motherly connects parents, doctors, and healthcare providers through seamless vaccination tracking, timely reminders, and simplified child healthcare management.',
     ],
     backLabel: 'Go Back',
   },
