@@ -18,6 +18,10 @@ import mothrlyImg from '../assets/project-mothrly.webp';
 import mothrlyImg1 from '../assets/mothrly-1.webp';
 import mothrlyImg2 from '../assets/mothrly-2.webp';
 import mothrlyImg3 from '../assets/mothrly-3.webp';
+import lead101Img from '../assets/project-lead101.webp';
+import lead101Img1 from '../assets/lead101-1.webp';
+import lead101Img2 from '../assets/lead101-2.webp';
+import lead101Img3 from '../assets/lead101-3.webp';
 import serviceWebImg from '../assets/service-web.webp';
 import serviceProductImg from '../assets/service-product.webp';
 import serviceMobileImg from '../assets/service-mobile.webp';
@@ -200,6 +204,16 @@ export const PROJECTS_DATA = {
         'Designed an all-in-one maternal care platform bringing together doctor consultations, nanny hiring, doula support, pediatric care, prenatal yoga, and baby growth tracking.',
       image: mothrlyImg,
       alt: 'Motherly maternal care specialists team portrait',
+      hasDetailPage: true,
+    },
+    {
+      id: 'lead101',
+      badge: 'Product Design',
+      title: 'LEAD101',
+      description:
+        'Designed an admissions CRM platform for educational institutions combining analytics, automation, and intuitive workflows across the admission lifecycle.',
+      image: lead101Img,
+      alt: 'Lead101 admissions CRM analytics dashboards on dual studio monitors',
       hasDetailPage: true,
     },
   ] as ProjectItem[],
@@ -445,6 +459,38 @@ export const PROJECT_DETAILS: Record<string, ProjectDetailData> = {
     ],
     closingParagraphs: [
       'Motherly connects parents, doctors, and healthcare providers through seamless vaccination tracking, timely reminders, and simplified child healthcare management.',
+    ],
+    backLabel: 'Go Back',
+  },
+  lead101: {
+    id: 'lead101',
+    title: 'LEAD101',
+    heroImage: lead101Img1,
+    heroAlt: 'Lead101 institution admin dashboard displayed on a laptop resting on dark stone',
+    heroWidth: 1800,
+    heroHeight: 1095,
+    aboutHeading: 'ABOUT WEBSITE',
+    aboutParagraphs: [
+      'Lead101 is a modern admissions CRM platform built to simplify how educational institutions manage enquiries, student journeys, and team collaboration. Designed with scalability in mind, the platform combines powerful analytics, automation, and intuitive workflows into a clean experience that helps institutions operate more efficiently.',
+      'From lead generation and communication tracking to admissions management and reporting, every interface is crafted to reduce complexity, improve productivity, and provide administrators with complete visibility across the entire admission lifecycle.',
+    ],
+    sectionHeading: 'BUILT FOR SMARTER ADMISSIONS',
+    sectionIntro:
+      "Lead101 was designed around a simple idea: managing admissions shouldn't feel overwhelming. Every screen is intentionally structured to surface the right information at the right moment, enabling institutions to make confident decisions with less effort.",
+    galleryWidth: 1200,
+    galleryHeight: 1200,
+    galleryImages: [
+      {
+        src: lead101Img2,
+        alt: 'Lead101 dashboard leads and application pipeline view on desktop monitor',
+      },
+      {
+        src: lead101Img3,
+        alt: 'Lead101 conversion analytics and speed to contact view on tablet',
+      },
+    ],
+    closingParagraphs: [
+      'The design focuses on clarity, hierarchy, and speed—combining intuitive dashboards, meaningful data visualization, and streamlined workflows into an experience that feels effortless.',
     ],
     backLabel: 'Go Back',
   },
