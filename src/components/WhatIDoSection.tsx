@@ -218,7 +218,7 @@ export function WhatIDoSection({ sectionRef, slotRef }: WhatIDoSectionProps) {
                       {item.number} {item.title}
                     </span>
 
-                    {/* Portavia chevron: points up when closed, rotates 180deg down when open */}
+                    {/* Chevron: points down when closed, rotates 180deg up when open */}
                     <svg
                       width="18"
                       height="18"
@@ -233,7 +233,7 @@ export function WhatIDoSection({ sectionRef, slotRef }: WhatIDoSectionProps) {
                         isOpen ? 'rotate-180 text-[#111111]' : 'rotate-0 text-[#303030]'
                       }`}
                     >
-                      <path d="m18 15-6-6-6 6" />
+                      <path d="m6 9 6 6 6-6" />
                     </svg>
                   </button>
 
